@@ -1,8 +1,8 @@
-# Counting conductivity inclusions
+# Spectral determination of the number of conductivity inclusions
 
 Code for the numerical results in
 
-> A. Abhishek and D. Choi, *Counting multiple conductivity inclusions from generalized polarization tensors*, 2026.
+> A. Abhishek and D. Choi, *Spectral determination of the number of conductivity inclusions*, 2026.
 
 The number of inclusions is found from the counting eigenvalues of a generalized eigenvalue problem, which is built from the contracted generalized polarization tensors of the second type.
 
